@@ -3,14 +3,14 @@
     <linearGradient id="rim" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#6b3257"/><stop offset="100%" stop-color="#3a2040"/></linearGradient></defs>
   <rect x="1" y="1" width="252" height="146" rx="13" fill="url(#surface)" stroke="url(#rim)" stroke-width="1"/>
   <text x="20" y="28" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#fff6fa">Languages</text>
-  <circle cx="64" cy="88" r="34" fill="none" stroke="#ff6ba8" stroke-width="14" stroke-dasharray="144.71 68.92" stroke-dashoffset="-0.00" transform="rotate(-90 64 88)"/>
-  <circle cx="64" cy="88" r="34" fill="none" stroke="#ff3b5c" stroke-width="14" stroke-dasharray="36.11 177.51" stroke-dashoffset="-146.21" transform="rotate(-90 64 88)"/>
-  <circle cx="64" cy="88" r="34" fill="none" stroke="#5b9cff" stroke-width="14" stroke-dasharray="17.68 195.95" stroke-dashoffset="-183.82" transform="rotate(-90 64 88)"/>
-  <circle cx="64" cy="88" r="34" fill="none" stroke="#b794f6" stroke-width="14" stroke-dasharray="8.94 204.69" stroke-dashoffset="-203.00" transform="rotate(-90 64 88)"/>
-  <circle cx="64" cy="88" r="34" fill="none" stroke="#f9b4d1" stroke-width="14" stroke-dasharray="0.50 213.13" stroke-dashoffset="-213.44" transform="rotate(-90 64 88)"/>
+  <circle cx="64" cy="88" r="34" fill="none" stroke="#ff6ba8" stroke-width="14" stroke-dasharray="204.07 9.56" stroke-dashoffset="-0.00" transform="rotate(-90 64 88)"/>
+  <circle cx="64" cy="88" r="34" fill="none" stroke="#ff3b5c" stroke-width="14" stroke-dasharray="2.52 211.10" stroke-dashoffset="-205.57" transform="rotate(-90 64 88)"/>
+  <circle cx="64" cy="88" r="34" fill="none" stroke="#5b9cff" stroke-width="14" stroke-dasharray="0.52 213.11" stroke-dashoffset="-209.59" transform="rotate(-90 64 88)"/>
+  <circle cx="64" cy="88" r="34" fill="none" stroke="#b794f6" stroke-width="14" stroke-dasharray="0.50 213.13" stroke-dashoffset="-211.61" transform="rotate(-90 64 88)"/>
+  <circle cx="64" cy="88" r="34" fill="none" stroke="#f9b4d1" stroke-width="14" stroke-dasharray="0.50 213.13" stroke-dashoffset="-213.37" transform="rotate(-90 64 88)"/>
   <rect x="120" y="47" width="9" height="9" rx="2" fill="#ff6ba8"/><text x="135" y="56" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#f0d3e0">Python</text>
-  <rect x="120" y="63" width="9" height="9" rx="2" fill="#ff3b5c"/><text x="135" y="72" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#f0d3e0">JavaScript</text>
+  <rect x="120" y="63" width="9" height="9" rx="2" fill="#ff3b5c"/><text x="135" y="72" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#f0d3e0">HTML</text>
   <rect x="120" y="79" width="9" height="9" rx="2" fill="#5b9cff"/><text x="135" y="88" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#f0d3e0">CSS</text>
-  <rect x="120" y="95" width="9" height="9" rx="2" fill="#b794f6"/><text x="135" y="104" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#f0d3e0">HTML</text>
+  <rect x="120" y="95" width="9" height="9" rx="2" fill="#b794f6"/><text x="135" y="104" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#f0d3e0">JavaScript</text>
   <rect x="120" y="111" width="9" height="9" rx="2" fill="#f9b4d1"/><text x="135" y="120" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#f0d3e0">Dockerfile</text>
 </svg>
