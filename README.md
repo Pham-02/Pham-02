@@ -5,13 +5,6 @@
 
 <!-- Profile video: upload assets/profile-video.mp4 by dragging it into this README editor.
      Replace the placeholder URL below with the GitHub user-attachments URL GitHub generates. -->
-<div align="center">
-  <video
-    src="https://github.com/user-attachments/assets/020f9e2d-0996-4b50-8379-af25382e7e60"
-    controls
-    width="670">
-  </video>
-</div>
 
 <!-- 800px grid: row 1 = 534 + 10 + 256 (both 356px tall). Row 2 = 414 + 10 + 112 + 10 + 254 (all 148px tall). -->
 <!-- Spotify uses the default theme (320x445 scaled to 256x356). -->
